@@ -20,6 +20,19 @@ namespace projektfeladat
             this.cim = cim;
             this.szerzo = szerzo;
             kolcsonozve = false;
-        }
+        
     }
+        public void kiir()
+        {
+            Console.WriteLine(id+"-"+cim+"-"+szerzo)
+                if(kolcsonozve==true)
+                {
+                    Console.WriteLine("Kolcsonozve");
+                }
+                else
+                {
+                    Console.WriteLine("Elerheto");
+                }
+        }
+}
 }
